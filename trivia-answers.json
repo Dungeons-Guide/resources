@@ -1,7 +1,7 @@
 {
   "how many fairy souls are there in deep caverns?": "21",
   "how many fairy souls are there in dungeon hub?": "7",
-  "how many fairy souls are there in dwarven mines?": "11",
+  "how many fairy souls are there in dwarven mines?": "15",
   "how many fairy souls are there in gold mine?": "12",
   "how many fairy souls are there in hub?": "80",
   "how many fairy souls are there in the hub?": "80",
@@ -13,8 +13,8 @@
   "how many fairy souls are there in the farming islands?": "20",
   "how many fairy souls are there in the park?": "12",
   "how many fairy souls are there in crimson isle?": "29",
-  "how many total fairy souls are there?": "266",
-  "how many unique minions are there?": "60",
+  "how many total fairy souls are there?": "289",
+  "how many unique minions are there?": "61",
   "what is the name of rick's brother?": "pat",
   "what is the name of the lady of the nether?": "elle",
   "what is the name of the painter in the hub?": "marco",
@@ -35,5 +35,9 @@
   "which of these is not a dragon in the end?": "zoomer dragon,weak dragon,stonk dragon,holy dragon,boomer dragon,stable dragon,elder dragon,booger dragon,older dragon,professor dragon",
   "which of these monsters only spawns at night?": "zombie villager,ghast",
   "which villager in the village gives you a rogue sword?": "jamie",
-  "what is the name of the vendor in the hub who sells stained glass?": "wool weaver"
+  "what is the name of the vendor in the hub who sells stained glass?": "wool weaver",
+  "what is the status of maxor?": "the wither lords",
+  "what is the status of goldor?": "the wither lords",
+  "what is the status of storm?": "the wither lords",
+  "what is the status of necron?": "the wither lords"
 }
