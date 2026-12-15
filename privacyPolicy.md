@@ -12,7 +12,7 @@ Contact: **privacy@dungeons.guide**.
 - **Online features**: the players in your tab list, the members of your Hypixel party, messages you send to your DG
   party, and the cosmetics you choose (including any text you enter for one).
 - **Purchases**: the features you bought or were given.
-- **Error reports** (only with your consent): the error, and DG, Minecraft and Java
+- **Error reports** (on by default, you can turn them off): the error, and DG, Minecraft and Java
   versions.
 - **Technical information**: your IP address and DG version, when DG connects to our services.
 
@@ -27,20 +27,20 @@ DG does not use cookies, advertising identifiers, or tracking technologies.
 We use this information to sign you in, deliver updates, show cosmetics and DG users, run DG parties, look up player
 stats, fix bugs (with error reports), keep records of purchases, and keep DG safe and enforce our rules.
 
-We rely on what is necessary to provide DG, on your consent for the features in section 3, and on our legitimate
-interest in providing DG's features (including information about other players) and keeping DG safe.
+We rely on what is necessary to provide DG, and on our legitimate interest in providing DG's features (including
+online features, error reports, and information about other players) and keeping DG safe. You can object to the
+optional uses at any time by turning them off (section 3).
 
 We do not sell your information or use it for advertising.
 
-## 3. Your choices and consent
-Some features use your information only with your consent. DG asks for each consent separately, works without it,
-and lets you give or withdraw it at any time in DG's settings:
+## 3. Your choices
+These are on by default. DG shows them when you first start it, and you can turn them off at any time at
+/dg -> Privacy:
 
 - **Online features**: lets other DG users see you through DG. You are shown as a DG user, you can join DG parties,
-  and your cosmetics are shown to others. Without it, you can still see other players' cosmetics and use DG's other
+  and your cosmetics are shown to others. With it off, you can still see other players' cosmetics and use DG's other
   features.
-- **Error reports**: lets DG send us reports when something goes wrong (section 1). DG asks when you turn on Collect
-  Error Logs.
+- **Error reports**: DG sends us reports when something goes wrong (section 1).
 
 You can also turn off individual features in DG's settings, such as Discord Rich Presence and player stats on join.
 
@@ -72,8 +72,7 @@ We may keep some information longer where needed to prevent abuse or meet legal 
 erased so that it cannot be recovered.
 
 ## 7. Your rights
-You can ask to access, copy, correct, or delete your information, to restrict or object to its use, or to withdraw
-consent. Email **privacy@dungeons.guide**; we will ask you to confirm the account is yours, for example by signing in
+You can ask to access, copy, correct, or delete your information, or to restrict or object to its use. Email **privacy@dungeons.guide**; we will ask you to confirm the account is yours, for example by signing in
 to DG on it. We respond within the time required by law (10 days under Korean law).
 
 You can also complain to a data protection authority: in Korea, the Personal Information Dispute Mediation Committee
@@ -94,8 +93,7 @@ Siyeong Song, Representative of SwiftLab LLC — privacy@dungeons.guide
 
 ## 11. Changes
 We may revise this policy. Revisions take effect when we publish them at the same address, except that changes which
-significantly affect your rights are announced at least 7 days before they take effect. If a revision affects
-something you consented to, DG asks for your consent again.
+significantly affect your rights are announced at least 7 days before they take effect.
 
 ## 12. Governing law
 This policy is governed by the laws of the Republic of Korea, including the Personal Information Protection Act. You
