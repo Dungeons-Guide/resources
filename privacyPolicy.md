@@ -11,8 +11,8 @@ Contact: **privacy@dungeons.guide**.
 - **Online features**: the players in your tab list, the members of your Hypixel party, messages you send to your DG
   party, and the cosmetics you choose (including any text you enter for one).
 - **Purchases**: the features you bought or were given.
-- **Error reports** (on by default, you can turn them off): the error, and DG, Minecraft and Java
-  versions.
+- **Error reports** (on by default, you can turn them off): the error, DG, Minecraft and Java
+  versions, and your installed mods and libraries.
 - **Dungeon data** (on by default, you can turn it off): recordings of dungeon rooms as you play them, including your
   movement and clicks, the players in them (their names, items and skins), system chat messages, and your DG party ID.
   Recordings are not linked to your account, but they can include your username.

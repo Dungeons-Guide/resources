@@ -33,7 +33,7 @@
             <size width="0" height="4"/>
             <Text text="• Purchases: the features you bought or were given." size="8" color="#FF000000"/>
             <size width="0" height="4"/>
-            <Text text="• Error reports (on by default, you can turn them off): the error, and DG, Minecraft and Java versions." size="8" color="#FF000000"/>
+            <Text text="• Error reports (on by default, you can turn them off): the error, DG, Minecraft and Java versions, and your installed mods and libraries." size="8" color="#FF000000"/>
             <size width="0" height="4"/>
             <Text text="• Dungeon data (on by default, you can turn it off): recordings of dungeon rooms as you play them, including your movement and clicks, the players in them (their names, items and skins), system chat messages, and your DG party ID. Recordings are not linked to your account, but they can include your username." size="8" color="#FF000000"/>
             <size width="0" height="4"/>
